@@ -13,19 +13,6 @@ lay the results out in a per-vendor / per-version tree.
 
 ---
 
-## Attribution
-
-The decompilation half of this pipeline (`decompile_docker.py`,
-`android{8,9,10}decompilation.py`) was written by **Zeinab El-Rewini** (University of
-Waterloo, 2021). This repository adds:
-
-- `android_file_extractor.py` — non-root, ADB-based acquisition path
-- a mount-free `mount()` in `decompile_docker.py` so the decompiler can consume a
-  plain directory tree instead of requiring a loop-mounted `system.img`
-- `build.prop` synthesis that is compatible with the decompiler's last-wins parser
-
----
-
 ## Requirements
 
 **Host (Stage 1):**
